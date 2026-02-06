@@ -6,12 +6,12 @@
 
 # Package files
 *.jar
-*.war
+# *.war
 *.ear
 
 # Build folders
-/build/
-/dist/
+ # /build/
+# /dist/
 /target/
 /out/
 
